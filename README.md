@@ -12,4 +12,4 @@ Static HTML and CSS. No build step, JavaScript or trackers.
 
 Open `index.html` in a browser to check a change. Pushing to `main` publishes it.
 
-The Archivo font is included under the licence in `assets/font-license.txt`.
+The JetBrains Mono font is included under the licence in `assets/font-license.txt`.
