@@ -1,0 +1,22 @@
+@font-face{font-family:Page;src:url(assets/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+*{box-sizing:border-box}
+h1,h2,p,ul,dl,dd{margin:0;padding:0}
+ul{list-style:none}
+.ic{width:24px;height:24px;flex:none}
+body{margin:0;background:#ffc629;color:#1d1532;font:450 1.0625rem/1.5 Page,system-ui,sans-serif}
+main{min-height:100vh;padding:20px;display:grid;gap:30px;align-content:space-between}
+h1{font-size:14.6vw;line-height:.86;font-weight:850;font-stretch:88%;letter-spacing:-.045em;margin-left:-.05em}
+h1 span{display:block}
+.role{font-size:clamp(1.35rem,2.5vw,2.1rem);line-height:1.2;font-weight:650;max-width:26ch;letter-spacing:-.015em}
+.copy{display:grid;gap:14px;max-width:62ch;align-content:start}
+nav a,section a{display:block;color:inherit;text-decoration:none;font-size:1.9rem;font-weight:750;line-height:1.15;letter-spacing:-.02em;padding:12px 0;border-top:3px solid}
+section{display:grid;gap:18px 48px}
+section a{font-size:1.55rem}
+nav a:last-child{border-bottom:3px solid}
+small{display:block;font-size:1rem;font-weight:450;letter-spacing:0;line-height:1.4;margin-top:4px}
+nav a:hover,section a:hover{background:#1d1532;color:#ffc629;padding-inline:14px}
+a:focus-visible{outline:4px solid #1d1532;outline-offset:4px}
+ul{display:flex;flex-wrap:wrap;gap:2px 20px;font-weight:650}
+@media(min-width:900px){main{padding:28px 40px 30px;grid-template-columns:1fr 1.25fr 1fr;gap:26px 48px}
+h1{grid-column:1/-1;font-size:min(14.6vw,30vh)}ul,section{grid-column:1/-1}ul{justify-content:space-between}section{grid-template-columns:repeat(3,1fr)}
+.copy{font-size:1rem}}
